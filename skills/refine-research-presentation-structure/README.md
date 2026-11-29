@@ -2,9 +2,9 @@
 
 一场有说服力的汇报，能让专家从几项成果的联系中看清整项研究推进了什么，从你选择策略的理由中看出你对科学问题的判断。
 
-这套 Skill 适用于科研报奖、成果答辩、专家面试及系列研究汇报。它帮你从四个地方梳理研究思路、打磨关键论证。
+这套 Skill 适用于科研报奖、项目及成果答辩、专家面试及系列研究汇报。它帮你从四个地方梳理研究思路、打磨关键论证。
 
-[下载 v1.0.2（ZIP）](https://github.com/riverbuilds-687/academic-writing-and-presentations/releases/download/refine-research-presentation-structure-v1.0.2/refine-research-presentation-structure-v1.0.2.zip) · [在 Codex 中使用](#在-codex-中使用)
+[下载 v1.4.2（ZIP）](https://github.com/riverbuilds-687/academic-writing-and-presentations/releases/download/refine-research-presentation-structure-v1.4.2/refine-research-presentation-structure-v1.4.2.zip) · [在 Codex 中使用](#在-codex-中使用)
 
 ## 一、成果总览，讲出多项研究的系统性和推进性
 
@@ -28,12 +28,20 @@
 
 已有 PPT 初稿时，可以只审一项成果，也可以修改整稿。它会结合页面、图表和已有讲稿，把建议落到具体位置，说明哪些地方已有依据、只需调整讲法，哪些结论还需要补充证据。材料充分时，会给出可直接替换的表述。整稿调整后，还会复查关键论证，确认删改中保留了支撑结论的证据。
 
+只有讲稿时，也可以直接提交讲稿。它会按听众当时已经知道的信息，检查口头论证、段落顺序和前后转场，并标出需要作者确认的科学判断。
+
 ## 在 Codex 中使用
 
-1. 下载并解压本页的 ZIP。把完整的 `refine-research-presentation-structure` 文件夹复制到 `~/.agents/skills/`（`~` 表示你的用户主目录）。复制后，文件位置应为 `~/.agents/skills/refine-research-presentation-structure/SKILL.md`。
-2. 新开一个 Codex 聊天，附上想讨论的材料。可以从一页 PPT、一段讲稿或一份完整初稿开始。有相关论文、图表或汇报时长要求时，可一并提供。
-3. 在消息中输入 `$refine-research-presentation-structure`，接着写明希望它帮你看什么。
+1. 下载并解压本页的 ZIP，将整个 `refine-research-presentation-structure` 文件夹放入个人技能目录。按包内《使用说明》，Windows 用户可放入 `%USERPROFILE%\.codex\skills\`。
+2. 新开 Work 聊天，输入 `$refine-research-presentation-structure`，附上这次要改的 PPT、讲稿或研究提纲。交代用途、修改范围，以及会影响取舍的时长或听众信息。
+3. 可以参考下面两种提问方式。
 
-> 请用 $refine-research-presentation-structure 帮我看这份答辩 PPT 的成果总览。评委能从这一页看出三项工作共同回答了什么问题吗？请指出该保留什么、哪里需要补一句解释，并给我一版改稿。
+**已有 PPT 初稿**
 
-如果 Codex 还找不到这个 Skill，可以在聊天中指定已解压的 [SKILL.md](./SKILL.md)，让助手读取后分析你的材料。
+> 请改总览和第二项成果。先判断三项工作是并列、递进还是共享同一组证据，再读第二项的图和备注。给我可放回页面的标题、建议保留的图和两页之间的转场。
+
+**只有讲稿或研究提纲**
+
+> 这是一次项目答辩。请看初步结果讲到了哪一步，后面的研究设计为什么值得做。直接改成我可以讲出口的一段话，把还需要我确认的科学判断单列出来。
+
+[查看 Skill 主文件](./SKILL.md)
