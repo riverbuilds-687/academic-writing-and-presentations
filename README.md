@@ -2,7 +2,7 @@
 
 面向科研工作者的学术写作与汇报工具集，围绕科研逻辑、科学表达与学术交流持续开发和更新。
 
-## 学术汇报思路优化 Skill
+## 学术表达与汇报设计 Skill
 
 **当前版本 v1.5.1　｜　更新于 2026.12.22**
 
@@ -168,6 +168,6 @@
 
 ---
 
-**[⬇ 下载学术汇报思路优化 Skill v1.5.1](https://github.com/riverbuilds-687/academic-writing-and-presentations/releases/download/refine-research-presentation-structure-v1.5.1/refine-research-presentation-structure-v1.5.1.zip)**
+**[⬇ 下载学术表达与汇报设计 Skill v1.5.1](https://github.com/riverbuilds-687/academic-writing-and-presentations/releases/download/refine-research-presentation-structure-v1.5.1/refine-research-presentation-structure-v1.5.1.zip)**
 
 如有使用建议或问题，欢迎通过 [GitHub Issues](https://github.com/riverbuilds-687/academic-writing-and-presentations/issues) 反馈。
